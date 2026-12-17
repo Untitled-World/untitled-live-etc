@@ -1,0 +1,30 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -7980360034504835818
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4005898429824796126
+  },
+  "m_Name": "",
+  "spriteRenderer": {
+    "m_FileID": 0,
+    "m_PathID": -8534565096326223115
+  },
+  "noteRenderers": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -8534565096326223115
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4042831432545466231
+    }
+  ],
+  "centerIconRenderer": {
+    "m_FileID": 0,
+    "m_PathID": 4042831432545466231
+  }
+}

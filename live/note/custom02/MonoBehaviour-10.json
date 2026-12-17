@@ -1,0 +1,102 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 1523415069529339256
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -6335298043502420760
+  },
+  "m_Name": "",
+  "spriteRenderer": {
+    "m_FileID": 0,
+    "m_PathID": -7923517219066177123
+  },
+  "noteRenderers": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -7923517219066177123
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6486641852036286771
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 9125707921581396118
+    }
+  ],
+  "defaultArrowSprites": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 5885047397102437502
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4777000766142299347
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8371333721801408859
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4825423957707303630
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8554636554107999356
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6615414000486573412
+    }
+  ],
+  "slanArrowSprites": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 5747232433171068452
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5636211878620934117
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1677419773835963886
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -492118247649022993
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1918109685456864654
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2203470665834856132
+    }
+  ],
+  "defaultArrow": {
+    "m_FileID": 0,
+    "m_PathID": 6486641852036286771
+  },
+  "slanArrow": {
+    "m_FileID": 0,
+    "m_PathID": 9125707921581396118
+  },
+  "defaultMoveRoot": {
+    "m_FileID": 0,
+    "m_PathID": 7542106412977479996
+  },
+  "slanMoveRoot": {
+    "m_FileID": 0,
+    "m_PathID": -8713819948392411568
+  },
+  "slanRoot": {
+    "m_FileID": 0,
+    "m_PathID": -2782516596126382950
+  }
+}

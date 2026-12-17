@@ -1,0 +1,22 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 5374140375989805186
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -9015479880324138585
+  },
+  "m_Name": "",
+  "spriteRenderer": {
+    "m_FileID": 0,
+    "m_PathID": 2524545821162474705
+  },
+  "noteRenderers": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 2524545821162474705
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -75068435205773081
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7082397547294771308
+  },
+  "m_Name": "",
+  "spriteRenderer": {
+    "m_FileID": 0,
+    "m_PathID": -4337074691206068219
+  },
+  "noteRenderers": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -4337074691206068219
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3213569660155212381
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5987896954954712501
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -619265265049542266
+    }
+  ],
+  "defaultArrowSprites": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 7266754022818913527
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -512930982740319121
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6898025135526235086
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1304530512985690649
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3677333221215735916
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1294474808671656207
+    }
+  ],
+  "slanArrowSprites": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -5134008335640201581
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4168777744671554870
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8168109011903270451
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8168109011903270451
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 670584627921351247
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6187030103343719396
+    }
+  ],
+  "defaultArrow": {
+    "m_FileID": 0,
+    "m_PathID": -3213569660155212381
+  },
+  "slanArrow": {
+    "m_FileID": 0,
+    "m_PathID": -5987896954954712501
+  },
+  "defaultMoveRoot": {
+    "m_FileID": 0,
+    "m_PathID": 3365390415450659598
+  },
+  "slanMoveRoot": {
+    "m_FileID": 0,
+    "m_PathID": -4128439949270247261
+  },
+  "slanRoot": {
+    "m_FileID": 0,
+    "m_PathID": -1958225570198623429
+  },
+  "centerIconRenderer": {
+    "m_FileID": 0,
+    "m_PathID": -619265265049542266
+  }
+}
